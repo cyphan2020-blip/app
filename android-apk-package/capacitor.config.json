@@ -1,0 +1,8 @@
+{
+  "appId": "com.constitutionalrights.app",
+  "appName": "Constitutional Rights",
+  "webDir": "build",
+  "server": {
+    "androidScheme": "https"
+  }
+}
